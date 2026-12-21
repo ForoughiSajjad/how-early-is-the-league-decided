@@ -1,0 +1,8 @@
+{
+ "results_xi": 0.0019,
+ "results_ridge": 0.5,
+ "market_xi": 0.04,
+ "market_ridge": 0.001,
+ "results_scale": 1.5,
+ "market_scale": 0.1
+}

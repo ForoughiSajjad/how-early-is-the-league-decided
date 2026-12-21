@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "How Early Is the League Decided? Code and data"
+authors:
+  - family-names: Foroughi
+    given-names: Sajjad
+  - family-names: Razminia
+    given-names: Kambiz
+license: MIT
+preferred-citation:
+  type: article
+  title: "How Early Is the League Decided? Calibration of Season-Outcome Forecasts Across 16 European Football Divisions"
+  authors:
+    - family-names: Foroughi
+      given-names: Sajjad
+    - family-names: Razminia
+      given-names: Kambiz
+  year: 2026
+  status: submitted

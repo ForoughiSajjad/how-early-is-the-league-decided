@@ -1,0 +1,36 @@
+{
+ "results_xi": 0.0019,
+ "results_ridge": 0.5,
+ "market_xi": 0.04,
+ "market_ridge": 0.001,
+ "results_scale": 1.5,
+ "market_scale": 0.2,
+ "results_carry": 0.75,
+ "market_carry": 0.1,
+ "results_new_shift": 0.3,
+ "market_new_shift": null,
+ "blend_weights": {
+  "top": [
+   0.6,
+   1.0,
+   0.9,
+   0.9,
+   0.7,
+   0.8,
+   1.0,
+   1.0
+  ],
+  "lower": [
+   0.5,
+   0.9,
+   0.9,
+   0.8,
+   0.6,
+   0.9,
+   1.0,
+   1.0
+  ]
+ },
+ "new_team_sd": 0.15,
+ "blend_scale": 1.0
+}

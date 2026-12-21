@@ -1,0 +1,9 @@
+# Tested with Python 3.12
+numpy==2.0.1
+pandas==2.2.2
+scipy==1.14.0
+scikit-learn==1.5.2
+matplotlib==3.10.5
+requests==2.32.3
+# the *_nr.parquet files were written with pyarrow 26; older versions cannot read them
+pyarrow==26.0.1

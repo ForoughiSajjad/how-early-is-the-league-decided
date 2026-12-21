@@ -1,0 +1,206 @@
+  results_u 2012: trained on 76 division-seasons
+  results_u 2013: trained on 92 division-seasons
+  results_u 2014: trained on 108 division-seasons
+  results_u 2015: trained on 124 division-seasons
+  results_u 2016: trained on 140 division-seasons
+  results_u 2017: trained on 156 division-seasons
+  results_u 2018: trained on 172 division-seasons
+  results_u 2019: trained on 188 division-seasons
+  results_u 2020: trained on 198 division-seasons
+  results_u 2021: trained on 213 division-seasons
+  results_u 2022: trained on 229 division-seasons
+  results_u 2023: trained on 245 division-seasons
+  results_u 2024: trained on 260 division-seasons
+  results_u 2025: trained on 276 division-seasons
+  market_u 2012: trained on 76 division-seasons
+  market_u 2013: trained on 92 division-seasons
+  market_u 2014: trained on 108 division-seasons
+  market_u 2015: trained on 124 division-seasons
+  market_u 2016: trained on 140 division-seasons
+  market_u 2017: trained on 156 division-seasons
+  market_u 2018: trained on 172 division-seasons
+  market_u 2019: trained on 188 division-seasons
+  market_u 2020: trained on 198 division-seasons
+  market_u 2021: trained on 213 division-seasons
+  market_u 2022: trained on 229 division-seasons
+  market_u 2023: trained on 245 division-seasons
+  market_u 2024: trained on 260 division-seasons
+  market_u 2025: trained on 276 division-seasons
+
+Brier score x1000 on the test seasons
+method                     raw  logistic  gbm_base  gbm_state  gbm_table
+forecaster event frac                                                   
+market_u   bot3  0.000  111.54    110.81    111.13     111.13     110.39
+                 0.125   95.20     94.70     94.78      94.99      95.33
+                 0.250   84.89     84.61     84.47      84.51      84.72
+                 0.375   78.00     77.57     77.97      78.02      77.98
+                 0.500   68.12     68.01     68.61      68.66      68.66
+                 0.625   57.97     57.96     58.05      58.28      58.41
+                 0.750   48.34     48.33     48.32      48.43      48.65
+                 0.875   35.82     35.79     35.55      36.12      35.96
+           title 0.000   37.40     37.38     37.50      37.37      36.85
+                 0.125   31.52     31.55     31.51      31.55      31.38
+                 0.250   27.89     28.03     28.07      28.15      28.38
+                 0.375   24.25     24.45     24.23      24.38      24.62
+                 0.500   21.16     21.24     21.28      21.32      21.41
+                 0.625   17.89     17.85     17.67      17.72      17.61
+                 0.750   13.28     13.05     13.20      13.54      13.31
+                 0.875    9.12      8.87      8.95       9.49       9.29
+           top4  0.000  106.91    106.92    107.13     107.34     105.77
+                 0.125   86.66     86.34     86.83      86.91      87.20
+                 0.250   74.56     74.55     74.61      74.68      74.81
+                 0.375   63.39     63.38     63.57      63.63      63.71
+                 0.500   52.37     52.42     52.56      52.43      52.67
+                 0.625   43.63     43.66     43.64      43.58      43.73
+                 0.750   33.29     33.17     33.54      33.54      33.67
+                 0.875   24.35     24.36     24.29      24.29      24.38
+results_u  bot3  0.000  115.21    114.03    114.97     114.25     110.35
+                 0.125  105.19    104.79    105.01     103.57      95.37
+                 0.250   92.04     92.06     91.78      90.84      84.72
+                 0.375   82.03     82.05     81.89      81.58      78.00
+                 0.500   71.47     71.52     71.59      71.56      68.72
+                 0.625   60.86     60.93     60.81      61.06      58.30
+                 0.750   50.15     50.22     50.53      50.72      48.69
+                 0.875   36.18     36.19     36.24      36.97      35.93
+           title 0.000   36.96     37.04     36.79      36.91      36.70
+                 0.125   34.49     34.63     34.41      34.10      31.22
+                 0.250   31.40     31.43     31.64      30.99      28.36
+                 0.375   26.96     26.92     27.01      26.76      24.47
+                 0.500   22.75     22.55     22.53      22.57      21.25
+                 0.625   18.35     17.93     18.08      17.84      17.54
+                 0.750   13.76     13.04     13.20      13.35      13.27
+                 0.875    9.51      9.12      8.99       9.86       9.30
+           top4  0.000  107.58    107.62    108.12     107.54     105.18
+                 0.125   98.71     98.65     98.94      97.74      87.36
+                 0.250   83.90     83.53     83.64      82.71      74.88
+                 0.375   70.42     69.84     70.17      69.02      63.60
+                 0.500   57.45     56.88     57.14      56.51      52.62
+                 0.625   47.56     47.24     47.31      46.85      43.74
+                 0.750   36.15     35.79     35.76      35.81      33.78
+                 0.875   25.48     25.48     25.35      25.07      24.29
+
+All cut-offs pooled (relative change, Holm p)
+                         forecaster event score         a          b   rel  p_holm
+                           market_u title brier  logistic        raw -0.06  1.0000
+                           market_u title brier  gbm_base   logistic  0.01  1.0000
+                           market_u title brier gbm_state   logistic  0.65  1.0000
+                           market_u title brier gbm_state   gbm_base  0.64  1.0000
+                           market_u title brier gbm_table  gbm_state -0.45  1.0000
+                           market_u title brier gbm_table        raw  0.14  1.0000
+                           market_u title   log  logistic        raw -0.13  1.0000
+                           market_u title   log  gbm_base   logistic  0.45  1.0000
+                           market_u title   log gbm_state   logistic  1.13  1.0000
+                           market_u title   log gbm_state   gbm_base  0.67  1.0000
+                           market_u title   log gbm_table  gbm_state -0.33  1.0000
+                           market_u title   log gbm_table        raw  0.67  1.0000
+                           market_u  top4 brier  logistic        raw -0.07  1.0000
+                           market_u  top4 brier  gbm_base   logistic  0.27  1.0000
+                           market_u  top4 brier gbm_state   logistic  0.32  1.0000
+                           market_u  top4 brier gbm_state   gbm_base  0.04  1.0000
+                           market_u  top4 brier gbm_table  gbm_state -0.15  1.0000
+                           market_u  top4 brier gbm_table        raw  0.10  1.0000
+                           market_u  top4   log  logistic        raw -0.18  1.0000
+                           market_u  top4   log  gbm_base   logistic  0.38  1.0000
+                           market_u  top4   log gbm_state   logistic  0.39  1.0000
+                           market_u  top4   log gbm_state   gbm_base  0.00  1.0000
+                           market_u  top4   log gbm_table  gbm_state -0.24  1.0000
+                           market_u  top4   log gbm_table        raw -0.03  1.0000
+                           market_u  bot3 brier  logistic        raw -0.35  1.0000
+                           market_u  bot3 brier  gbm_base   logistic  0.19  1.0000
+                           market_u  bot3 brier gbm_state   logistic  0.42  0.0384
+                           market_u  bot3 brier gbm_state   gbm_base  0.23  1.0000
+                           market_u  bot3 brier gbm_table  gbm_state  0.01  1.0000
+                           market_u  bot3 brier gbm_table        raw  0.08  1.0000
+                           market_u  bot3   log  logistic        raw -0.40  1.0000
+                           market_u  bot3   log  gbm_base   logistic  0.25  0.4602
+                           market_u  bot3   log gbm_state   logistic  0.53  0.0078
+                           market_u  bot3   log gbm_state   gbm_base  0.28  0.4788
+                           market_u  bot3   log gbm_table  gbm_state -0.03  1.0000
+                           market_u  bot3   log gbm_table        raw  0.10  1.0000
+                          results_u title brier  logistic        raw -0.79  1.0000
+                          results_u title brier  gbm_base   logistic -0.04  1.0000
+                          results_u title brier gbm_state   logistic -0.12  1.0000
+                          results_u title brier gbm_state   gbm_base -0.08  1.0000
+                          results_u title brier gbm_table  gbm_state -5.19  0.0078
+                          results_u title brier gbm_table        raw -6.05  0.0504
+                          results_u title   log  logistic        raw -0.77  1.0000
+                          results_u title   log  gbm_base   logistic  0.44  1.0000
+                          results_u title   log gbm_state   logistic  0.16  1.0000
+                          results_u title   log gbm_state   gbm_base -0.27  1.0000
+                          results_u title   log gbm_table  gbm_state -6.48  0.0078
+                          results_u title   log gbm_table        raw -7.05  0.0078
+                          results_u  top4 brier  logistic        raw -0.49  0.9790
+                          results_u  top4 brier  gbm_base   logistic  0.24  1.0000
+                          results_u  top4 brier gbm_state   logistic -0.72  0.3782
+                          results_u  top4 brier gbm_state   gbm_base -0.96  0.0264
+                          results_u  top4 brier gbm_table  gbm_state -6.75  0.0078
+                          results_u  top4 brier gbm_table        raw -7.88  0.0078
+                          results_u  top4   log  logistic        raw -0.78  0.2604
+                          results_u  top4   log  gbm_base   logistic  0.21  1.0000
+                          results_u  top4   log gbm_state   logistic -0.65  0.4640
+                          results_u  top4   log gbm_state   gbm_base -0.87  0.0264
+                          results_u  top4   log gbm_table  gbm_state -6.42  0.0078
+                          results_u  top4   log gbm_table        raw -7.76  0.0078
+                          results_u  bot3 brier  logistic        raw -0.24  0.3782
+                          results_u  bot3 brier  gbm_base   logistic  0.17  1.0000
+                          results_u  bot3 brier gbm_state   logistic -0.24  1.0000
+                          results_u  bot3 brier gbm_state   gbm_base -0.41  1.0000
+                          results_u  bot3 brier gbm_table  gbm_state -5.01  0.0078
+                          results_u  bot3 brier gbm_table        raw -5.46  0.0078
+                          results_u  bot3   log  logistic        raw -0.17  1.0000
+                          results_u  bot3   log  gbm_base   logistic  0.26  0.6720
+                          results_u  bot3   log gbm_state   logistic  0.01  1.0000
+                          results_u  bot3   log gbm_state   gbm_base -0.24  1.0000
+                          results_u  bot3   log gbm_table  gbm_state -5.40  0.0078
+                          results_u  bot3   log gbm_table        raw -5.55  0.0078
+results_u gbm_table vs market_u raw title brier gbm_table market_raw -0.29  1.0000
+results_u gbm_table vs market_u raw title   log gbm_table market_raw  0.39  1.0000
+results_u gbm_table vs market_u raw  top4 brier gbm_table market_raw -0.00  1.0000
+results_u gbm_table vs market_u raw  top4   log gbm_table market_raw -0.10  1.0000
+results_u gbm_table vs market_u raw  bot3 brier gbm_table market_raw  0.08  1.0000
+results_u gbm_table vs market_u raw  bot3   log gbm_table market_raw  0.20  1.0000
+
+Per cut-off cells (576 tests; with 10,000 draws the smallest Holm p is 0.058, so cells are descriptive: unadjusted p < 0.05)
+brier: logistic vs raw: 7 of 48 cut-off x event cells with p < 0.05; better 7, worse 0
+brier: gbm_base vs logistic: 4 of 48 cut-off x event cells with p < 0.05; better 0, worse 4
+brier: gbm_state vs logistic: 11 of 48 cut-off x event cells with p < 0.05; better 6, worse 5
+brier: gbm_state vs gbm_base: 11 of 48 cut-off x event cells with p < 0.05; better 8, worse 3
+brier: gbm_table vs gbm_state: 23 of 48 cut-off x event cells with p < 0.05; better 23, worse 0
+brier: gbm_table vs raw: 20 of 48 cut-off x event cells with p < 0.05; better 20, worse 0
+log: logistic vs raw: 10 of 48 cut-off x event cells with p < 0.05; better 8, worse 2
+log: gbm_base vs logistic: 4 of 48 cut-off x event cells with p < 0.05; better 0, worse 4
+log: gbm_state vs logistic: 10 of 48 cut-off x event cells with p < 0.05; better 4, worse 6
+log: gbm_state vs gbm_base: 7 of 48 cut-off x event cells with p < 0.05; better 5, worse 2
+log: gbm_table vs gbm_state: 24 of 48 cut-off x event cells with p < 0.05; better 24, worse 0
+log: gbm_table vs raw: 21 of 48 cut-off x event cells with p < 0.05; better 20, worse 1
+
+Calibration slope on the test seasons
+forecaster  market_u                      ... results_u               
+method      gbm_base gbm_state gbm_table  ... gbm_table logistic   raw
+event frac                                ...                         
+bot3  0.000     0.88      0.89      0.91  ...      0.94     0.97  0.75
+      0.125     0.97      0.98      0.98  ...      0.98     0.95  0.85
+      0.250     0.99      1.01      1.02  ...      1.03     1.02  0.98
+      0.375     0.99      0.99      1.01  ...      1.02     1.03  1.03
+      0.500     1.02      1.04      1.04  ...      1.04     1.03  1.02
+      0.625     1.05      1.06      1.05  ...      1.04     1.02  1.02
+      0.750     1.01      1.02      1.00  ...      1.01     0.95  0.97
+      0.875     1.02      0.99      1.00  ...      1.01     0.96  0.95
+title 0.000     0.94      1.01      0.97  ...      0.97     1.08  0.97
+      0.125     0.93      1.00      1.00  ...      0.99     1.09  0.99
+      0.250     1.01      1.08      1.08  ...      1.08     1.11  1.10
+      0.375     1.11      1.19      1.13  ...      1.15     1.17  1.20
+      0.500     1.07      1.06      1.06  ...      1.07     1.11  1.24
+      0.625     1.04      1.07      1.09  ...      1.08     1.07  1.32
+      0.750     1.05      1.02      1.04  ...      1.07     1.00  1.39
+      0.875     1.06      1.00      1.01  ...      1.03     0.97  1.36
+top4  0.000     0.96      0.97      0.98  ...      0.98     1.05  1.03
+      0.125     0.91      0.94      0.95  ...      0.94     0.99  1.08
+      0.250     0.95      0.98      0.99  ...      1.00     1.02  1.16
+      0.375     0.97      0.99      1.00  ...      1.01     1.02  1.20
+      0.500     1.01      1.02      1.03  ...      1.03     1.05  1.23
+      0.625     1.06      1.02      1.03  ...      1.01     1.04  1.21
+      0.750     1.15      1.05      1.04  ...      1.04     1.01  1.25
+      0.875     1.08      0.94      0.93  ...      0.94     0.93  1.12
+
+[24 rows x 10 columns]

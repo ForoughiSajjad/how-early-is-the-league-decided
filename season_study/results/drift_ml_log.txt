@@ -1,0 +1,45 @@
+ratings: 53,703 rows, 291 division-seasons, 17s
+pairs: 214,812
+
+Test seasons 2012-13 to 2025-26: mean Gaussian log score (lower = better) and squared error by model
+                 nll       sq
+model                        
+boosting    -0.57365  0.02326
+linear      -0.51848  0.02430
+random_walk -0.50163  0.02526
+
+By horizon (log score)
+model  boosting  linear  random_walk
+h                                   
+0.125   -1.0461 -0.9405      -0.9244
+0.250   -0.7233 -0.6598      -0.6451
+0.375   -0.5383 -0.4939      -0.4799
+0.500   -0.4066 -0.3710      -0.3575
+0.625   -0.3040 -0.2727      -0.2593
+0.750   -0.2008 -0.1767      -0.1599
+0.875   -0.0902 -0.0691      -0.0427
+1.000    0.0417  0.0548       0.1210
+
+Paired bootstrap over division-seasons
+metric        A           B     diff      rel   ci_low  ci_high      p  p_holm
+   nll boosting random_walk -0.07205 -0.14303 -0.08417 -0.06026 0.0001  0.0006
+   nll boosting      linear -0.05448 -0.10450 -0.06427 -0.04512 0.0001  0.0006
+   nll   linear random_walk -0.01757 -0.03488 -0.02191 -0.01326 0.0001  0.0006
+    sq boosting random_walk -0.00202 -0.08056 -0.00248 -0.00158 0.0001  0.0006
+    sq boosting      linear -0.00103 -0.04269 -0.00129 -0.00079 0.0001  0.0006
+    sq   linear random_walk -0.00099 -0.03957 -0.00127 -0.00071 0.0001  0.0006
+
+Permutation importance of the mean model (2012-13, trained on 2007-11):
+rel_m         0.084812
+gap           0.043716
+ppg_rel       0.019986
+tier          0.009423
+frac          0.003908
+h             0.003282
+trend         0.002539
+n_teams       0.001408
+since_last    0.001363
+new           0.000000
+dtype: float64
+
+64s

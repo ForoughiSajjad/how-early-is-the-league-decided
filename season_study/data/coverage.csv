@@ -1,0 +1,337 @@
+Div,Season,teams,matches,expected,duplicate_pairs,missing_results,complete,prematch_odds,closing_odds,shots_on_target,country,division,tier,period
+E0,2005,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2006,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2007,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2008,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2009,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2010,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2011,20,380,380,0,0,True,1.0,0.0,1.0,England,Premier League,1,tuning
+E0,2012,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2013,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2014,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2015,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2016,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2017,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2018,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2019,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2020,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2021,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2022,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2023,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2024,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E0,2025,20,380,380,0,0,True,1.0,1.0,1.0,England,Premier League,1,test
+E1,2005,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2006,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2007,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2008,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2009,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2010,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2011,24,552,552,0,0,True,1.0,0.0,1.0,England,Championship,2,tuning
+E1,2012,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2013,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2014,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2015,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2016,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2017,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2018,24,552,552,0,0,True,1.0,1.0,0.9981884057971014,England,Championship,2,test
+E1,2019,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2020,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2021,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2022,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2023,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2024,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E1,2025,24,552,552,0,0,True,1.0,1.0,1.0,England,Championship,2,test
+E2,2005,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2006,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2007,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2008,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2009,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2010,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2011,24,552,552,0,0,True,1.0,0.0,1.0,England,League One,3,tuning
+E2,2012,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2013,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2014,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2015,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2016,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2017,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2018,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2019,23,400,506,0,0,False,0.9975,1.0,1.0,England,League One,3,test
+E2,2020,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2021,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2022,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2023,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2024,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E2,2025,24,552,552,0,0,True,1.0,1.0,1.0,England,League One,3,test
+E3,2005,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2006,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2007,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2008,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2009,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2010,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2011,24,552,552,0,0,True,1.0,0.0,1.0,England,League Two,4,tuning
+E3,2012,24,552,552,0,0,True,1.0,0.9963768115942029,1.0,England,League Two,4,test
+E3,2013,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2014,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2015,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2016,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2017,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2018,24,552,552,0,0,True,1.0,0.9963768115942029,1.0,England,League Two,4,test
+E3,2019,24,440,552,0,0,False,0.990909090909091,1.0,1.0,England,League Two,4,test
+E3,2020,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2021,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2022,24,552,552,0,0,True,0.9981884057971014,1.0,1.0,England,League Two,4,test
+E3,2023,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2024,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+E3,2025,24,552,552,0,0,True,1.0,1.0,1.0,England,League Two,4,test
+EC,2005,22,462,462,0,0,True,1.0,0.0,1.0,England,National League,5,tuning
+EC,2006,24,552,552,0,0,True,0.9981884057971014,0.0,1.0,England,National League,5,tuning
+EC,2007,24,552,552,0,0,True,1.0,0.0,1.0,England,National League,5,tuning
+EC,2008,24,552,552,0,0,True,0.9764492753623188,0.0,1.0,England,National League,5,tuning
+EC,2009,23,506,506,0,0,True,1.0,0.0,1.0,England,National League,5,tuning
+EC,2010,24,552,552,0,0,True,1.0,0.0,1.0,England,National League,5,tuning
+EC,2011,24,552,552,0,0,True,0.9619565217391305,0.0,1.0,England,National League,5,tuning
+EC,2012,24,552,552,0,0,True,1.0,1.0,1.0,England,National League,5,test
+EC,2013,24,552,552,0,0,True,1.0,0.9945652173913043,1.0,England,National League,5,test
+EC,2014,24,552,552,0,0,True,1.0,0.9873188405797102,1.0,England,National League,5,test
+EC,2015,24,552,552,0,0,True,1.0,1.0,1.0,England,National League,5,test
+EC,2016,24,552,552,0,0,True,1.0,0.9909420289855072,0.0,England,National League,5,test
+EC,2017,24,552,552,0,0,True,1.0,1.0,0.0,England,National League,5,test
+EC,2018,24,552,552,0,0,True,1.0,1.0,0.0,England,National League,5,test
+EC,2019,24,451,552,0,0,False,1.0,1.0,0.0,England,National League,5,test
+EC,2020,23,477,506,0,0,False,0.9979035639412998,1.0,0.0,England,National League,5,test
+EC,2021,23,506,506,0,0,True,1.0,1.0,0.0,England,National League,5,test
+EC,2022,24,552,552,0,0,True,1.0,1.0,0.0,England,National League,5,test
+EC,2023,24,552,552,0,0,True,0.9981884057971014,1.0,0.0,England,National League,5,test
+EC,2024,24,552,552,0,0,True,1.0,1.0,0.0,England,National League,5,test
+EC,2025,24,552,552,0,0,True,0.9782608695652174,1.0,0.0,England,National League,5,test
+D1,2005,18,306,306,0,0,True,1.0,0.0,0.0,Germany,Bundesliga,1,tuning
+D1,2006,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2007,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2008,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2009,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2010,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2011,18,306,306,0,0,True,1.0,0.0,1.0,Germany,Bundesliga,1,tuning
+D1,2012,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2013,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2014,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2015,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2016,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2017,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2018,18,306,306,0,0,True,1.0,0.9967320261437909,1.0,Germany,Bundesliga,1,test
+D1,2019,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2020,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2021,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2022,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2023,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D1,2024,18,306,306,0,0,True,1.0,1.0,0.9967320261437909,Germany,Bundesliga,1,test
+D1,2025,18,306,306,0,0,True,1.0,1.0,1.0,Germany,Bundesliga,1,test
+D2,2005,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2006,18,306,306,0,0,True,1.0,0.0,1.0,Germany,2. Bundesliga,2,tuning
+D2,2007,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2008,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2009,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2010,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2011,18,306,306,0,0,True,1.0,0.0,0.0,Germany,2. Bundesliga,2,tuning
+D2,2012,18,306,306,0,0,True,1.0,1.0,0.0,Germany,2. Bundesliga,2,test
+D2,2013,18,306,306,0,0,True,1.0,1.0,0.0,Germany,2. Bundesliga,2,test
+D2,2014,18,306,306,0,0,True,1.0,1.0,0.0,Germany,2. Bundesliga,2,test
+D2,2015,18,306,306,0,0,True,1.0,1.0,0.0,Germany,2. Bundesliga,2,test
+D2,2016,18,306,306,0,0,True,1.0,1.0,0.0,Germany,2. Bundesliga,2,test
+D2,2017,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2018,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2019,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2020,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2021,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2022,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2023,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2024,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+D2,2025,18,306,306,0,0,True,1.0,1.0,1.0,Germany,2. Bundesliga,2,test
+SP1,2005,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2006,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2007,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2008,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2009,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2010,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2011,20,380,380,0,0,True,1.0,0.0,1.0,Spain,La Liga,1,tuning
+SP1,2012,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2013,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2014,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2015,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2016,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2017,20,380,380,0,0,True,1.0,0.9973684210526316,1.0,Spain,La Liga,1,test
+SP1,2018,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2019,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2020,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2021,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2022,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2023,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2024,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP1,2025,20,380,380,0,0,True,1.0,1.0,1.0,Spain,La Liga,1,test
+SP2,2005,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2006,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2007,22,446,462,0,0,False,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2008,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2009,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2010,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2011,22,462,462,0,0,True,1.0,0.0,0.0,Spain,Segunda Division,2,tuning
+SP2,2012,22,462,462,0,0,True,1.0,0.9956709956709957,0.0,Spain,Segunda Division,2,test
+SP2,2013,22,462,462,0,0,True,1.0,0.9978354978354979,0.0,Spain,Segunda Division,2,test
+SP2,2014,22,462,462,0,0,True,1.0,1.0,0.0,Spain,Segunda Division,2,test
+SP2,2015,22,462,462,0,0,True,1.0,0.9978354978354979,0.0,Spain,Segunda Division,2,test
+SP2,2016,22,462,462,0,0,True,1.0,0.9891774891774892,0.0,Spain,Segunda Division,2,test
+SP2,2017,22,462,462,0,0,True,1.0,0.9978354978354979,1.0,Spain,Segunda Division,2,test
+SP2,2018,22,462,462,0,0,True,0.9545454545454546,0.9545454545454546,0.9545454545454546,Spain,Segunda Division,2,test
+SP2,2019,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2020,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2021,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2022,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2023,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2024,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+SP2,2025,22,462,462,0,0,True,1.0,1.0,1.0,Spain,Segunda Division,2,test
+I1,2005,20,380,380,0,0,True,1.0,0.0,0.9631578947368421,Italy,Serie A,1,tuning
+I1,2006,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2007,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2008,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2009,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2010,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2011,20,380,380,0,0,True,1.0,0.0,1.0,Italy,Serie A,1,tuning
+I1,2012,20,380,380,0,0,True,1.0,0.9947368421052631,0.9973684210526316,Italy,Serie A,1,test
+I1,2013,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2014,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2015,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2016,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2017,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2018,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2019,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2020,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2021,20,380,380,0,0,True,0.9973684210526316,1.0,1.0,Italy,Serie A,1,test
+I1,2022,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2023,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2024,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I1,2025,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie A,1,test
+I2,2005,22,462,462,0,0,True,1.0,0.0,0.0,Italy,Serie B,2,tuning
+I2,2006,22,462,462,0,0,True,1.0,0.0,0.0,Italy,Serie B,2,tuning
+I2,2007,22,462,462,0,0,True,0.9978354978354979,0.0,0.0,Italy,Serie B,2,tuning
+I2,2008,22,462,462,0,0,True,0.9978354978354979,0.0,0.0,Italy,Serie B,2,tuning
+I2,2009,22,462,462,0,0,True,0.987012987012987,0.0,0.0,Italy,Serie B,2,tuning
+I2,2010,22,462,462,0,0,True,1.0,0.0,0.0,Italy,Serie B,2,tuning
+I2,2011,22,462,462,0,0,True,1.0,0.0,0.0,Italy,Serie B,2,tuning
+I2,2012,22,462,462,0,0,True,1.0,0.9675324675324676,0.0,Italy,Serie B,2,test
+I2,2013,22,462,462,0,0,True,1.0,0.9956709956709957,0.0,Italy,Serie B,2,test
+I2,2014,22,462,462,0,0,True,1.0,0.9956709956709957,0.0,Italy,Serie B,2,test
+I2,2015,22,462,462,0,0,True,1.0,0.9956709956709957,0.0,Italy,Serie B,2,test
+I2,2016,22,462,462,0,0,True,1.0,0.9956709956709957,0.0,Italy,Serie B,2,test
+I2,2017,22,462,462,0,0,True,1.0,0.9956709956709957,1.0,Italy,Serie B,2,test
+I2,2018,19,342,342,0,0,True,1.0,1.0,0.9970760233918129,Italy,Serie B,2,test
+I2,2019,20,380,380,0,0,True,0.9842105263157894,0.9947368421052631,1.0,Italy,Serie B,2,test
+I2,2020,20,380,380,0,0,True,0.9947368421052631,0.9973684210526316,0.9973684210526316,Italy,Serie B,2,test
+I2,2021,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie B,2,test
+I2,2022,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie B,2,test
+I2,2023,20,380,380,0,0,True,0.9973684210526316,1.0,1.0,Italy,Serie B,2,test
+I2,2024,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie B,2,test
+I2,2025,20,380,380,0,0,True,1.0,1.0,1.0,Italy,Serie B,2,test
+F1,2005,20,380,380,0,0,True,1.0,0.0,0.9973684210526316,France,Ligue 1,1,tuning
+F1,2006,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2007,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2008,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2009,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2010,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2011,20,380,380,0,0,True,1.0,0.0,1.0,France,Ligue 1,1,tuning
+F1,2012,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2013,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2014,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2015,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2016,20,380,380,0,0,True,1.0,1.0,0.9973684210526316,France,Ligue 1,1,test
+F1,2017,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2018,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2019,20,279,380,0,0,False,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2020,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2021,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2022,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2023,18,306,306,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2024,18,306,306,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F1,2025,18,306,306,0,0,True,1.0,1.0,1.0,France,Ligue 1,1,test
+F2,2005,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2006,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2007,20,348,380,0,0,False,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2008,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2009,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2010,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2011,20,380,380,0,0,True,1.0,0.0,0.0,France,Ligue 2,2,tuning
+F2,2012,20,380,380,0,0,True,1.0,1.0,0.0,France,Ligue 2,2,test
+F2,2013,20,380,380,0,0,True,1.0,1.0,0.0,France,Ligue 2,2,test
+F2,2014,20,380,380,0,0,True,1.0,1.0,0.0,France,Ligue 2,2,test
+F2,2015,20,380,380,0,0,True,1.0,1.0,0.0,France,Ligue 2,2,test
+F2,2016,20,380,380,0,0,True,1.0,1.0,0.0,France,Ligue 2,2,test
+F2,2017,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 2,2,test
+F2,2018,20,380,380,0,0,True,1.0,1.0,1.0,France,Ligue 2,2,test
+F2,2019,20,280,380,0,0,False,1.0,1.0,1.0,France,Ligue 2,2,test
+F2,2020,20,380,380,0,0,True,1.0,1.0,0.9973684210526316,France,Ligue 2,2,test
+F2,2021,20,380,380,0,0,True,1.0,1.0,0.9973684210526316,France,Ligue 2,2,test
+F2,2022,20,380,380,0,0,True,1.0,1.0,0.9973684210526316,France,Ligue 2,2,test
+F2,2023,20,379,380,0,0,False,1.0,1.0,1.0,France,Ligue 2,2,test
+F2,2024,18,306,306,0,0,True,1.0,1.0,1.0,France,Ligue 2,2,test
+F2,2025,18,305,306,0,1,False,1.0,1.0,0.9967320261437909,France,Ligue 2,2,test
+N1,2005,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2006,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2007,18,274,306,0,0,False,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2008,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2009,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2010,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2011,18,306,306,0,0,True,1.0,0.0,0.0,Netherlands,Eredivisie,1,tuning
+N1,2012,18,306,306,0,0,True,1.0,0.9901960784313726,0.0,Netherlands,Eredivisie,1,test
+N1,2013,18,306,306,0,0,True,1.0,1.0,0.0,Netherlands,Eredivisie,1,test
+N1,2014,18,306,306,0,0,True,1.0,0.9967320261437909,0.0,Netherlands,Eredivisie,1,test
+N1,2015,18,306,306,0,0,True,1.0,1.0,0.0,Netherlands,Eredivisie,1,test
+N1,2016,18,306,306,0,0,True,1.0,1.0,0.0,Netherlands,Eredivisie,1,test
+N1,2017,18,306,306,0,0,True,1.0,0.9901960784313726,1.0,Netherlands,Eredivisie,1,test
+N1,2018,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2019,18,232,306,0,0,False,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2020,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2021,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2022,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2023,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2024,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+N1,2025,18,306,306,0,0,True,1.0,1.0,1.0,Netherlands,Eredivisie,1,test
+P1,2005,18,306,306,0,0,True,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2006,16,240,240,0,0,True,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2007,16,208,240,0,0,False,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2008,16,240,240,0,0,True,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2009,16,240,240,0,0,True,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2010,16,240,240,0,0,True,1.0,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2011,16,240,240,0,0,True,0.9958333333333333,0.0,0.0,Portugal,Primeira Liga,1,tuning
+P1,2012,16,240,240,0,0,True,1.0,0.9958333333333333,0.0,Portugal,Primeira Liga,1,test
+P1,2013,16,240,240,0,0,True,1.0,1.0,0.0,Portugal,Primeira Liga,1,test
+P1,2014,18,306,306,0,0,True,1.0,0.9967320261437909,0.0,Portugal,Primeira Liga,1,test
+P1,2015,18,306,306,0,0,True,1.0,1.0,0.0,Portugal,Primeira Liga,1,test
+P1,2016,18,306,306,0,0,True,1.0,1.0,0.0,Portugal,Primeira Liga,1,test
+P1,2017,18,306,306,0,0,True,1.0,0.9934640522875817,1.0,Portugal,Primeira Liga,1,test
+P1,2018,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2019,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2020,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2021,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2022,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2023,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2024,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+P1,2025,18,306,306,0,0,True,1.0,1.0,1.0,Portugal,Primeira Liga,1,test
+T1,2005,18,306,306,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2006,18,290,306,0,0,False,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2007,18,306,306,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2008,18,306,306,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2009,17,272,272,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2010,18,306,306,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2011,18,306,306,0,0,True,1.0,0.0,0.0,Turkey,Super Lig,1,tuning
+T1,2012,18,306,306,0,0,True,1.0,0.9967320261437909,0.0,Turkey,Super Lig,1,test
+T1,2013,18,306,306,0,0,True,1.0,0.9934640522875817,0.0,Turkey,Super Lig,1,test
+T1,2014,18,306,306,0,0,True,1.0,0.9967320261437909,0.0,Turkey,Super Lig,1,test
+T1,2015,18,306,306,0,0,True,1.0,1.0,0.0,Turkey,Super Lig,1,test
+T1,2016,18,306,306,0,0,True,1.0,0.9967320261437909,0.0,Turkey,Super Lig,1,test
+T1,2017,18,306,306,0,0,True,1.0,0.9901960784313726,1.0,Turkey,Super Lig,1,test
+T1,2018,18,306,306,0,0,True,1.0,1.0,1.0,Turkey,Super Lig,1,test
+T1,2019,18,306,306,0,0,True,1.0,1.0,1.0,Turkey,Super Lig,1,test
+T1,2020,21,420,420,0,0,True,1.0,1.0,1.0,Turkey,Super Lig,1,test
+T1,2021,20,380,380,0,0,True,1.0,1.0,1.0,Turkey,Super Lig,1,test
+T1,2022,19,342,342,0,0,True,0.9152046783625731,0.9152046783625731,0.9152046783625731,Turkey,Super Lig,1,test
+T1,2023,20,380,380,0,0,True,1.0,1.0,0.9973684210526316,Turkey,Super Lig,1,test
+T1,2024,19,342,342,0,0,True,1.0,1.0,0.9970760233918129,Turkey,Super Lig,1,test
+T1,2025,18,306,306,0,0,True,1.0,1.0,1.0,Turkey,Super Lig,1,test
